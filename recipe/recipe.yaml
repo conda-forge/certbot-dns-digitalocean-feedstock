@@ -1,5 +1,5 @@
 context:
-  version: "5.10.0"
+  version: "5.11.0"
 
 package:
   name: certbot-dns-digitalocean
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/c/certbot-dns-digitalocean/certbot_dns_digitalocean-${{ version }}.tar.gz
-  sha256: cf2b65632c9f9da15dc21f0302cfdad994c0d3a70fdc97192d0467b7046d91f6
+  sha256: 964f01f77e4399d2b78df6b7123dd980499f224b2605222886c51dc935562241
 
 build:
   noarch: python
